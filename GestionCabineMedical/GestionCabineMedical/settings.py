@@ -68,7 +68,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'GestionCabineMedical.wsgi.application'
+WSGI_APPLICATION = 'GestionCabineMedical.GestionCabineMedical.wsgi.application'
 
 
 # Database
@@ -123,3 +123,4 @@ STATIC_URL = 'static/'
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 AUTH_USER_MODEL = 'AccountApp.User'
+MEDIA_ROOT=BASE_DIR/ 'media'
