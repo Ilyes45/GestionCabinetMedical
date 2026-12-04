@@ -6,4 +6,5 @@ __pycache__/
 .env
 .idea/
 .vscode/
+db.sqlite3
 "@ | Set-Content .gitignore
