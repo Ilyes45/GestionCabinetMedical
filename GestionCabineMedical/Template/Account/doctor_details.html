@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Doctor List</h1>
+    <table  border="1">
+<tr>
+    <th>license_number</th>
+    <th>username</th>
+    <th>lastname</th>
+    <th>phone</th>
+    <th>speccialites</th>
+</tr>
+
+<tr>
+    <td>{{doctor.license_number}}</td>
+    <td>{{doctor.first_name}}</td>
+    <td>{{doctor.last_name}}</td>
+    <td>{{doctor.phone}}</td>
+    <td>
+        {% for s in doctor.specialities.all %}
+        {{s.name}}
+        {% endfor %}
+    </td>
+    
+</tr>
+    </table>
+    <h2>les rdvs</h2>
+    {% for rdv in rdvs %}
+    <ul>
+    <li>{{rdv.reason}}</li>
+    <li>{{rdv.appointment_date}}</li>
+    <li>{{rdv.status}}</li>
+    <li>{{rdv.patient}}</li>
+    </ul>
+    <h2>no des rdvs</h2>
+    {% endfor %}
+</body>
+</html>

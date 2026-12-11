@@ -6,6 +6,26 @@
     <title>Document</title>
 </head>
 <body>
- {{doctors}}
+    <h1>Doctor List</h1>
+    <table  border="1">
+<tr>
+    <th>license_number</th>
+    <th>username</th>
+    <th>lastname</th>
+    <th>phone</th>
+    <th>actions</th>
+</tr>
+{% for doctor in doctors %}
+<tr>
+    <td>{{doctor.license_number}}</td>
+    <td>{{doctor.first_name}}</td>
+    <td>{{doctor.last_name}}</td>
+    <td>{{doctor.phone}}</td>
+    <td><a href="{% url 'doctorDetails' doctor.id %}">Detailles</a></td>
+    {% empty %}
+</tr>
+    <h3></h3>
+    {% endfor %}
+    </table>
 </body>
 </html>
